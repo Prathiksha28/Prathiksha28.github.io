@@ -117,7 +117,7 @@ a{color:var(--blue)}
       </div>
       <div class="stop">
         <div class="dot" aria-hidden="true"><svg viewBox="0 0 50 50"><path d="M25 5l16 6v12c0 11-7 19-16 22C16 42 9 34 9 23V11z" fill="#1d2bd8"/><path d="M25 5l16 6v12c0 11-7 19-16 22z" fill="#16209f"/><path d="M18 25l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div><h3>Identity provider</h3><p>Keycloak, EztoAuth and the NEVIS CIAM platform</p></div>
+        <div><h3>Identity provider</h3><p>Keycloak, EztoAuth and enterprise CIAM platforms</p></div>
       </div>
       <div class="stop">
         <div class="dot" aria-hidden="true"><svg viewBox="0 0 50 50"><circle cx="17" cy="25" r="10" fill="none" stroke="#1d2bd8" stroke-width="5"/><path d="M27 25h17M38 25v8M44 25v6" stroke="#1d2bd8" stroke-width="5" stroke-linecap="round"/><circle cx="17" cy="25" r="3" fill="#ffd23f"/></svg></div>
@@ -139,7 +139,7 @@ a{color:var(--blue)}
 <section class="band" aria-label="Highlights">
   <div class="wrap figs">
     <div><div class="fig-n">3.5+ yrs</div><p class="fig-l">Full-time backend experience, plus a 7-month internship</p></div>
-    <div><div class="fig-n">200,000+</div><p class="fig-l">User accounts migrated onto the NEVIS CIAM platform</p></div>
+    <div><div class="fig-n">200,000+</div><p class="fig-l">User accounts migrated onto a client's CIAM platform</p></div>
     <div><div class="fig-n">5+</div><p class="fig-l">ID verification providers connected for India and the UAE</p></div>
     <div><div class="fig-n">10–15</div><p class="fig-l">Customers served by EztoVerify workflows</p></div>
   </div>
@@ -166,14 +166,15 @@ a{color:var(--blue)}
         <div class="when">Jan 2026 – Present</div>
         <div>
           <h3>Software Engineer – Level 2</h3>
-          <p class="org">Grootan Technologies, Chennai. Client project: NEVIS (Nevis Security AG, a Swiss cybersecurity and CIAM company)</p>
+          <p class="org">Grootan Technologies, Chennai. Client: a Swiss cybersecurity and CIAM company</p>
           <ul>
-            <li>Designed and coded just-in-time user migration for the MariaDB-backed NEVIS CIAM platform, moving 200,000+ accounts across multiple clients at first login and resolving post-migration issues.</li>
-            <li>Developed CIAM features with Java and MariaDB alongside the Nevis client team, from requirements through delivery, and reviewed teammates' code.</li>
-            <li>Resolved critical production issues on live debugging calls with the client, inspecting Kubernetes pods, logs and Helm configurations and monitoring deployments with Argo CD, Grafana and Prometheus.</li>
-            <li>Extended GitHub Actions CI/CD pipelines with automated test stages and vulnerability scanning to catch defects and security issues before release.</li>
+            <li>Designed and coded just-in-time user migration for the client's MariaDB-backed CIAM platform, moving 200,000+ accounts across multiple clients at first login and resolving post-migration issues.</li>
+            <li>Built CIAM features in Java and MariaDB through regular client calls, and reviewed teammates' pull requests.</li>
+            <li>Resolved critical production issues in live client debugging sessions using Kubernetes, Helm, Argo CD, Grafana and Prometheus.</li>
+            <li>Fixed security vulnerabilities and added tests and vulnerability scanning to GitHub Actions CI/CD pipelines.</li>
+            <li>Deployed confidential-computing components into Intel SGX enclaves on Kubernetes using MarbleRun.</li>
           </ul>
-          <div class="tags"><span>CIAM</span><span>Java</span><span>MariaDB</span><span>Kubernetes</span><span>Argo CD</span><span>GitHub Actions</span></div>
+          <div class="tags"><span>CIAM</span><span>Java</span><span>MariaDB</span><span>Kubernetes</span><span>Intel SGX</span><span>MarbleRun</span><span>GitHub Actions</span></div>
         </div>
       </li>
       <li class="job">
@@ -183,9 +184,9 @@ a{color:var(--blue)}
           <p class="org">Grootan Technologies, Chennai. Products: EztoAuth (IAM) and EztoVerify (identity verification)</p>
           <ul>
             <li>Engineered REST API connectors to 5+ ID verification providers for Indian and UAE government IDs.</li>
-            <li>Built a provider management portal (Python backend, JavaScript front end, GitLab CI) that serves as the connector layer for all verification providers.</li>
-            <li>Delivered configurable verification workflows and UI for 10–15 customers, with results sent via Kafka.</li>
-            <li>Built SAML, OAuth2 and OpenID Connect SSO for EztoAuth and set up SAML SSO for customers.</li>
+            <li>Built a provider management portal (Python, JavaScript, GitLab CI) as the connector layer for all providers.</li>
+            <li>Delivered configurable verification workflows for 300+ users across 10–15 customers, sending results via Kafka.</li>
+            <li>Built SAML, OAuth2 and OpenID Connect SSO for EztoAuth's 200+ users and set up customer SAML SSO.</li>
           </ul>
           <div class="tags"><span>SAML</span><span>OAuth2</span><span>OpenID Connect</span><span>Kafka</span><span>Python</span><span>REST APIs</span></div>
         </div>
@@ -287,7 +288,7 @@ a{color:var(--blue)}
     ["Identity & access management", ["OAuth2", "OpenID Connect", "SAML", "SSO", "JWT", "Keycloak", "CIAM", "Identity verification"]],
     ["Architecture & APIs", ["REST APIs", "Microservices", "System design"]],
     ["Databases & messaging", ["MySQL", "MariaDB", "Kafka"]],
-    ["DevOps & monitoring", ["Docker", "Kubernetes", "Helm", "Argo CD", "GitHub Actions", "GitLab CI", "Git", "Maven", "Gradle", "Grafana", "Prometheus"]],
+    ["DevOps & monitoring", ["Docker", "Kubernetes", "Helm", "Argo CD", "MarbleRun", "Intel SGX", "GitHub Actions", "GitLab CI", "Git", "Maven", "Gradle", "Grafana", "Prometheus"]],
     ["Practices & tools", ["Agile / Scrum", "Postman", "Production support & debugging"]]
   ];
   const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
